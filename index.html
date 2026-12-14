@@ -138,10 +138,10 @@ details[open].card summary::after { transform: rotate(-90deg); }
 <!-- DATOS: lo único que cambia cada día. El resto de la página no se toca. -->
 <script id="datos" type="application/json">
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-14",
   "presupuesto": 1500,
   "total_por_persona": null,
-  "total_nota": "Falta que salgan los vuelos directos y los paquetes; el Riu Republica ya está a 1.498 € por persona (10 noches, 15→25 ago).",
+  "total_nota": "Falta que salgan los vuelos directos y los paquetes; el Riu Republica estaba a 1.498 € por persona (10 noches, 15→25 ago).",
   "alerta": "",
   "alerta_enlace": "",
   "chollo": "",
@@ -149,13 +149,13 @@ details[open].card summary::after { transform: rotate(-90deg); }
   "reservar_por_que": "Aún no hay vuelos directos desde Barcelona ni paquetes para agosto 2027; suelen salir entre enero y marzo. De momento, a esperar.",
   "vuelo": {
     "precio": null,
-    "texto": "Todavía no hay vuelos directos a Santo Domingo con vuelta desde Punta Cana para agosto 2027. Con escala, desde 1.236 € (Air Europa, 15→25 ago).",
+    "texto": "Hoy no se han podido consultar los vuelos (fallo de conexión con Google Flights). Último dato: aún no hay vuelos directos a Santo Domingo con vuelta desde Punta Cana para agosto 2027. Con escala, desde 1.236 € (Air Europa, 15→25 ago, dato del 12 dic).",
     "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE1KABqBwgBEgNCQ05yBwgBEgNTRFEaIBIKMjAyNy0wOC0yNSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAED&tfu=EgIIAQ"
   },
   "paquete": {
     "precio": null,
     "texto": "Paquete vuelo directo desde Barcelona + Riu Republica: aún no a la venta para agosto 2027.",
-    "enlace": "https://www.logitravel.com/viajes/america/republica-dominicana/bavaro/vuelo-hotel/"
+    "enlace": "https://www.logitravel.com/viajes/america/republica-dominicana/punta-cana/vuelo-hotel/"
   },
   "hotel": {
     "precio": 1498,
@@ -164,22 +164,22 @@ details[open].card summary::after { transform: rotate(-90deg); }
   },
   "mas_opciones": [
     {
-      "nombre": "Air Europa · con escala (referencia), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
+      "nombre": "Air Europa · con escala (referencia del 12 dic), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
       "precio": 1236,
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDU0RRGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQM&tfu=EgIIAQ"
     },
     {
-      "nombre": "British Airways + American · con escala (referencia, 2 escalas), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
+      "nombre": "British Airways + American · con escala (referencia del 12 dic, 2 escalas), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
       "precio": 1247,
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDU0RRGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQM&tfu=EgIIAQ"
     },
     {
-      "nombre": "Avianca · con escala (referencia), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
+      "nombre": "Avianca · con escala (referencia del 12 dic), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
       "precio": 1282,
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDU0RRGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQM&tfu=EgIIAQ"
     },
     {
-      "nombre": "Air Europa · con escala (referencia), Punta Cana i/v, 15→25 ago",
+      "nombre": "Air Europa · con escala (referencia del 12 dic), Punta Cana i/v, 15→25 ago",
       "precio": 1081,
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDUFVKGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
@@ -571,6 +571,14 @@ details[open].card summary::after { transform: rotate(-90deg); }
       "directo_sdq": null,
       "escala": 1081,
       "escala_sdq": 1236
+    },
+    {
+      "fecha": "2026-12-13",
+      "total": null,
+      "paquete": null,
+      "hotel": null,
+      "directo": null,
+      "directo_sdq": null
     }
   ],
   "google": {
@@ -589,13 +597,13 @@ details[open].card summary::after { transform: rotate(-90deg); }
       "vuelta": "2027-08-25",
       "puj": {
         "directo": null,
-        "escala": 1081,
-        "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE1KABqBwgBEgNCQ05yBwgBEgNQVUoaIBIKMjAyNy0wOC0yNSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAEB&tfu=EgIIAQ"
+        "escala": null,
+        "enlace": null
       },
       "sdq": {
         "directo": null,
-        "escala": 1236,
-        "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE1KABqBwgBEgNCQ05yBwgBEgNTRFEaIBIKMjAyNy0wOC0yNSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAED&tfu=EgIIAQ"
+        "escala": null,
+        "enlace": null
       }
     },
     {
@@ -604,12 +612,12 @@ details[open].card summary::after { transform: rotate(-90deg); }
       "puj": {
         "directo": null,
         "escala": null,
-        "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE4KABqBwgBEgNCQ05yBwgBEgNQVUoaIBIKMjAyNy0wOC0yOCgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAEB&tfu=EgIIAQ"
+        "enlace": null
       },
       "sdq": {
         "directo": null,
         "escala": null,
-        "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE4KABqBwgBEgNCQ05yBwgBEgNTRFEaIBIKMjAyNy0wOC0yOCgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAED&tfu=EgIIAQ"
+        "enlace": null
       }
     },
     {
@@ -618,12 +626,12 @@ details[open].card summary::after { transform: rotate(-90deg); }
       "puj": {
         "directo": null,
         "escala": null,
-        "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTIxKABqBwgBEgNCQ05yBwgBEgNQVUoaIBIKMjAyNy0wOC0zMSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAEB&tfu=EgIIAQ"
+        "enlace": null
       },
       "sdq": {
         "directo": null,
         "escala": null,
-        "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTIxKABqBwgBEgNCQ05yBwgBEgNTRFEaIBIKMjAyNy0wOC0zMSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAED&tfu=EgIIAQ"
+        "enlace": null
       }
     }
   ],
