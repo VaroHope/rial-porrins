@@ -138,10 +138,10 @@ details[open].card summary::after { transform: rotate(-90deg); }
 <!-- DATOS: lo único que cambia cada día. El resto de la página no se toca. -->
 <script id="datos" type="application/json">
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "presupuesto": 1500,
   "total_por_persona": null,
-  "total_nota": "Falta que salgan los vuelos directos y los paquetes; el Riu Republica hoy está a 1.518 € por persona (10 noches, 15→25 ago).",
+  "total_nota": "Falta que salgan los vuelos directos y los paquetes; el Riu Republica estaba a 1.518 € por persona (10 noches, 15→25 ago, dato del 17 dic).",
   "alerta": "",
   "alerta_enlace": "",
   "chollo": "",
@@ -149,7 +149,7 @@ details[open].card summary::after { transform: rotate(-90deg); }
   "reservar_por_que": "Aún no hay vuelos directos desde Barcelona ni paquetes para agosto 2027; suelen salir entre enero y marzo. De momento, a esperar.",
   "vuelo": {
     "precio": null,
-    "texto": "Todavía no hay vuelos directos a Santo Domingo con vuelta desde Punta Cana para agosto 2027. Con escala, desde 1.318 € (JetBlue, 15→25 ago, dato del 16 dic). Tampoco hay aún directos a Punta Cana.",
+    "texto": "Todavía no hay vuelos directos a Santo Domingo con vuelta desde Punta Cana para agosto 2027. Con escala, desde 1.207 € (Air Europa, 15→25 ago). Tampoco hay aún directos a Punta Cana.",
     "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE1KABqBwgBEgNCQ05yBwgBEgNTRFEaIBIKMjAyNy0wOC0yNSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAED&tfu=EgIIAQ"
   },
   "paquete": {
@@ -164,24 +164,29 @@ details[open].card summary::after { transform: rotate(-90deg); }
   },
   "mas_opciones": [
     {
-      "nombre": "JetBlue · con escala (referencia del 16 dic), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
-      "precio": 1318,
+      "nombre": "Air Europa · con escala (referencia), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
+      "precio": 1207,
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDU0RRGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQM&tfu=EgIIAQ"
     },
     {
-      "nombre": "Air Europa · con escala (referencia del 16 dic), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
-      "precio": 1322,
+      "nombre": "British Airways + American · con escala (referencia), ida Santo Domingo / vuelta Punta Cana, 15→25 ago",
+      "precio": 1249,
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDU0RRGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQM&tfu=EgIIAQ"
     },
     {
-      "nombre": "Air Europa · con escala (referencia del 12 dic), Punta Cana i/v, 15→25 ago",
-      "precio": 1081,
+      "nombre": "Air Transat · con escala (referencia), Punta Cana i/v, 15→25 ago (viaje largo, 29 h)",
+      "precio": 894,
+      "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDUFVKGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQE&tfu=EgIIAQ"
+    },
+    {
+      "nombre": "Air Europa · con escala (referencia), Punta Cana i/v, 15→25 ago",
+      "precio": 1052,
       "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI3LTA4LTE1agcIARIDQkNOcgcIARIDUFVKGh4SCjIwMjctMDgtMjVqBwgBEgNQVUpyBwgBEgNCQ05AAUgBcAGYAQE&tfu=EgIIAQ"
     },
     {
       "nombre": "Iberojet · directo Barcelona → Punta Cana (aún sin tarifas 2027)",
       "precio": null,
-      "enlace": "https://www.iberojet.com/en/flights-from-barcelona-to-punta-cana"
+      "enlace": "https://www.iberojet.com/es/vuelos-a-punta-cana-republica-dominicana"
     }
   ],
   "historico": [
@@ -600,11 +605,21 @@ details[open].card summary::after { transform: rotate(-90deg); }
       "hotel": 1518,
       "directo": null,
       "directo_sdq": null
+    },
+    {
+      "fecha": "2026-12-18",
+      "total": null,
+      "paquete": null,
+      "hotel": null,
+      "directo": null,
+      "directo_sdq": null,
+      "escala": 894,
+      "escala_sdq": 1207
     }
   ],
   "google": {
-    "precio": 1081,
-    "nivel": "high",
+    "precio": 894,
+    "nivel": "typical",
     "rango": [
       730,
       1050
@@ -618,12 +633,12 @@ details[open].card summary::after { transform: rotate(-90deg); }
       "vuelta": "2027-08-25",
       "puj": {
         "directo": null,
-        "escala": null,
+        "escala": 894,
         "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE1KABqBwgBEgNCQ05yBwgBEgNQVUoaIBIKMjAyNy0wOC0yNSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAEB&tfu=EgIIAQ"
       },
       "sdq": {
         "directo": null,
-        "escala": null,
+        "escala": 1207,
         "enlace": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhogEgoyMDI3LTA4LTE1KABqBwgBEgNCQ05yBwgBEgNTRFEaIBIKMjAyNy0wOC0yNSgAagcIARIDUFVKcgcIARIDQkNOQAFIAXABmAED&tfu=EgIIAQ"
       }
     },
